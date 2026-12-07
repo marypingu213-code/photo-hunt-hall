@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>照片尋寶大廳</title><link rel="icon" href="data:,">
+<link rel="preload" href="v2/assets/huninn-subset.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Huninn';src:url('v2/assets/huninn-subset.woff2') format('woff2');font-display:block}
+:root{--ink:#4A3F35;--ink2:#7a6e63}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:'Huninn','jf open 粉圓','Noto Sans TC','Noto Sans CJK TC','Microsoft JhengHei',sans-serif;color:var(--ink);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4vh,46px);padding:clamp(20px,4vw,60px);
+background:radial-gradient(closest-side,#BFE3F5cc,#BFE3F500) -10vw -20vh/60vw 60vh no-repeat,radial-gradient(closest-side,#F9D0D6cc,#F9D0D600) 85vw 60vh/55vw 55vh no-repeat,radial-gradient(closest-side,#FFE9A8bb,#FFE9A800) 80vw -15vh/45vw 45vh no-repeat,radial-gradient(closest-side,#C8EBD9bb,#C8EBD900) -8vw 70vh/45vw 45vh no-repeat,#FFF8EC}
+.kicker{font-size:clamp(16px,2vw,26px);color:var(--ink2);background:#fff9;border-radius:40px;padding:6px 26px}
+h1{font-size:clamp(44px,8vw,110px);line-height:1.1;text-align:center;font-weight:normal;letter-spacing:.06em;color:#3d6f9c;text-shadow:4px 4px 0 #fff}
+.sub{font-size:clamp(18px,2.4vw,32px);color:var(--ink2);text-align:center;margin-top:-8px}
+.cards{display:flex;gap:clamp(18px,3vw,48px);flex-wrap:wrap;justify-content:center;width:100%}
+a.card{width:min(440px,92vw);border-radius:44px;background:#fffd;border:5px solid #fff;box-shadow:0 10px 0 #0000000f;text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:12px;padding:34px 26px 30px;border-top:22px solid var(--c);transition:transform .15s,box-shadow .15s;position:relative}
+a.card:hover,a.card:focus-visible{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 18px 0 #0000000f;outline:none}
+a.card:active{transform:translateY(2px)}
+.ic{width:120px;height:120px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center}
+.ic svg{width:72px;height:72px}
+a.card b{font-size:clamp(30px,3.4vw,46px);font-weight:normal;text-align:center;line-height:1.2}
+a.card p{font-size:clamp(18px,2vw,26px);color:#5c5147;text-align:center;line-height:1.5}
+.tag{font-size:clamp(15px,1.6vw,21px);background:var(--c);border-radius:20px;padding:3px 16px;color:#4A3F35}
+.go{margin-top:8px;font-size:clamp(20px,2.2vw,28px);background:var(--c);border-radius:36px;padding:8px 34px;box-shadow:0 5px 0 #0000001a}
+.new{position:absolute;right:-8px;top:-20px;background:#E07A8B;color:#fff;font-size:22px;border-radius:24px;padding:4px 16px;transform:rotate(8deg);border:3px solid #fff;box-shadow:0 3px 6px #0003}
+.foot{font-size:clamp(14px,1.5vw,20px);color:var(--ink2)}
+</style></head><body>
+<div class="kicker">資源班 · 戶外教學回顧</div>
+<h1>照片尋寶大廳</h1>
+<div class="sub">選一個要玩的版本吧！</div>
+<div class="cards">
+<a class="card" style="--c:#BFE3F5" href="https://marypingu213-code.github.io/photo-hunt-kit/"><div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#4A3F35" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="28" r="13"/><path d="M38 38l12 12"/></g></svg></div><b>照片尋寶大冒險</b><span class="tag">第一版</span><p>照片切成兩半，<br>分成紅、藍、綠三組找</p><span class="go">進去玩 →</span></a>
+<a class="card" style="--c:#F9D0D6" href="./v2/"><span class="new">新！</span><div class="ic"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 18h12a6 6 0 1 1 12 0h12v12a6 6 0 1 0 0 12v12H38a6 6 0 1 0-12 0H14V42a6 6 0 1 1 0-12z" fill="none" stroke="#4A3F35" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>照片尋寶大冒險 2</b><span class="tag">六個班級</span><p>六個班級一起找，<br>照片可以切成 2 張或 4 張</p><span class="go">進去玩 →</span></a>
+</div>
+<div class="foot">兩個版本的加分板、輪盤紀錄各自獨立，不會混在一起</div>
+</body></html>
