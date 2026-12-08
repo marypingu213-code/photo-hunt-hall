@@ -157,7 +157,7 @@ function paintAreas(){
   c.querySelector('.pcs').innerHTML=ps.length?ps.map(p=>`<div class="pc">${tileSVG(m,p)}<span>${p}</span></div>`).join(''):'<div class="none">這裡沒有</div>'});
  document.getElementById('areaTitle').textContent='寶藏藏在這'+ZH[used.size]+'個櫃子';
  const np=PIECES(m).length;
- document.getElementById('areaFoot').innerHTML=`<b>看一看、找一找</b>。每張照片被切成 <b>${np} 張</b>，找齊 ${np} 張回座位，找完記得關好喔！`}
+ document.getElementById('areaFoot').innerHTML=`<b>看一看、找一找</b>。找回照片回座位`}
 function paintCuts(){
  document.querySelectorAll('.slide.areas .gsw button').forEach(b=>b.classList.toggle('on',+b.dataset.c===mode()));
  document.querySelectorAll('.reveal').forEach(s=>{const n=s.dataset.photo,m=photoCuts(n);
